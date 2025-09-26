@@ -2,7 +2,7 @@
 
 export default function LogoDark() {
     return (
-        <div className="flex items-center">
+        <div>
             {/*Light mode logo*/}
             <Image
                 src = "/LogoLight.png"
