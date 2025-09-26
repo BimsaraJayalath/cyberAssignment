@@ -1,10 +1,10 @@
 ﻿import LogoLight from "../components/logoLight";
+import Header from "../components/header";
 
 export default function ProductsPage() {
     return (
         <main>
-            <h1> Products </h1>
-            <LogoLight/>
+            <Header/>
         </main>
     );
 }
