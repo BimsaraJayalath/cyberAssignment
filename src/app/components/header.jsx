@@ -17,9 +17,37 @@ export default function Header(){
                 />
                 <span className="ml-2 text-lg text-[#656565] font-normal">Search</span>
             </div>
-            <div className="flex flex-row items-center w-[351px] h-[19px]">
-                <button> Home </button>
-                <button> About </button>
+            <div className="flex flex-row items-center w-[351px] h-[19px] m-4">
+                <button className={"headerBtn"}> Home </button>
+                <button className={"headerBtn"}> About </button>
+                <button className={"headerBtn"}> Contact Us </button>
+                <button className={"headerBtn"}> Blog </button>
+            </div>
+            <div className="flex justify-around flex-row items-center w-[144px] h-[32px] m-4">
+                <button>
+                    <Image
+                    src = "/Favorites.png"
+                    alt = "Favorites Icon"
+                    width={32}
+                    height={32}
+                    />
+                </button>
+                <button>
+                    <Image
+                        src = "/Cart.png"
+                        alt = "Favorites Icon"
+                        width={32}
+                        height={32}
+                    />
+                </button>
+                <button>
+                    <Image
+                        src = "/User.png"
+                        alt = "Favorites Icon"
+                        width={32}
+                        height={32}
+                    />
+                </button>
             </div>
         </header>
     )

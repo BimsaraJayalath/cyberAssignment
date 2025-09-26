@@ -4,5 +4,5 @@
                 className={"text-black ${className}"}>
             {children}
         </button>
-    )
+    );
 }
