@@ -3,7 +3,7 @@ import LogoDark from "./logoDark"
 import Image from "next/image";
 import SubNavButton from "./subnavButton";
 import SubNavDivider from "./subnavDivider";
-import ProductAdMain from "@/app/components/productAdMain";
+import ProductAdBanner from "@/app/components/productAdBanner";
 export default function Header(){
 
     return(
@@ -107,8 +107,9 @@ export default function Header(){
             </div>
         </header>
         <main>
-            <div className={"grid-cols-1"}>
-                <ProductAdMain/>
+            <div className={"grid grid-cols-2"}>
+                <ProductAdBanner/>
+                <ProductAdBanner/>
                 Product Component Goes here
             </div>
 
