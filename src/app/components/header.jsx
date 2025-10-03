@@ -65,11 +65,16 @@ export default function Header(){
                 </button>
             </div>
             {/* Sub Nav Header */}
-            <div className="flex flex-row bg-gray-700">
-                <subNavButton
+            <div className="flex flex-row bg-gray-700 h-[81px] items-center justify-center">
+                <SubNavButton
                 image="/globe.svg"
                 text="Computers"
                 alt="Computers Icon"
+                />
+                <SubNavButton
+                    image="/globe.svg"
+                    text="Computers"
+                    alt="Computers Icon"
                 />
             </div>
         </header>
