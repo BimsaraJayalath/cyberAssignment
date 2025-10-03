@@ -2,7 +2,7 @@
 
 export default function SubNavButton({ imagePath, text, alt = "Button Icon" }) {
     return (
-        <button className="flex items-center gap-2 px-4 py-2 my-2 hover:bg-gray-600 transition-colors rounded-2xl">
+        <button className="flex items-center gap-2 px-4 py-2 my-2 hover:bg-gray-600 transition-colors rounded-2xl cursor-pointer">
             {imagePath && (
                 <Image
                     src={imagePath}

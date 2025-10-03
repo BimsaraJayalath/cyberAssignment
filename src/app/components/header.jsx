@@ -66,7 +66,7 @@ export default function Header(){
                 </button>
             </div>
             {/* Sub Nav Header */}
-            <div className="flex flex-row bg-[#2E2E2E] items-center justify-center">
+            <div className="flex-row bg-[#2E2E2E] items-center justify-center hidden md:flex">
                 <SubNavButton
                     imagePath="/Phones.svg"
                     text="Phones"
