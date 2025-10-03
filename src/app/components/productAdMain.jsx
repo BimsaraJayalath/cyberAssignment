@@ -1,8 +1,8 @@
 ﻿import Image from "next/image";
-export default function ProductAdMain({bgColor = "#211C24"}){
+export default function ProductAdMain({bgColor = "#211C24", isImageLeft=true}){
     return(
         <div
-            className={"flex bg-gray-300 items-center"}
+            className={`flex ${isImageLeft ? "flex-row": "flex-row-reverse"} bg-gray-300 items-center`}
         style={{backgroundColor: bgColor}}
         >
             <div className={"flex"}>
