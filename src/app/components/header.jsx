@@ -4,28 +4,16 @@ import Image from "next/image";
 import {useState, useEffect} from "react";
 export default function Header(){
 
-    const [isMobile, setIsMobile] = useState(false);
-
-    useEffect(() => {
-        const handleResize = () => {
-            setIsMobile(window.innerWidth < 768);
-        };
-
-        handleResize();
-        window.addEventListener("resize", handleResize);
-
-        return () => window.removeEventListener("resize", handleResize);
-    }, []);
-
     return(
-        <header className="flex justify-between md:justify-center items-center p-4 bg-[#FFFFFF] text-black">
-            <div className="mr-8">
+        <header className="flex justify-between md:justify-center p-4 bg-[#FFFFFF] text-black">
+            {/* Logo div */}
+            <div className="mr-8 flex items-center">
                 <LogoDark/>
             </div>
             {/* Desktop Header Box */}
-            <div className="hidden md:flex items-center space-x-6">
+            <div className="flex-1 hidden md:flex items-center space-x-6 justify-center">
                 {/* Search Box */}
-                <div className="flex flex-row items-center bg-[#F5F5F5] max-w-[433px] h-[56px] px-4 rounded-xl flex-1 ">
+                <div className="flex flex-1 items-center bg-[#F5F5F5] max-w-[433px] h-[56px] px-4 rounded-xl ">
                     <Image
                         src = "/SearchIcon.png"
                         alt = "Search Icon"
@@ -35,14 +23,14 @@ export default function Header(){
                     <span className="ml-2 text-lg text-[#656565] font-normal">Search</span>
                 </div>
                 {/* Buttons Nav */}
-                <div className="flex-row m-4">
+                <div className="flex m-4">
                     <button className={"headerBtn"}> Home </button>
                     <button className={"headerBtn"}> About </button>
                     <button className={"headerBtn"}> Contact Us </button>
                     <button className={"headerBtn"}> Blog </button>
                 </div>
                 {/* Buttons Fav*/}
-                <div className="flex justify-around flex-row items-center w-[144px] h-[32px] m-4">
+                <div className="flex justify-around items-center max-w-[144px] h-[32px] m-4">
                     <button>
                         <Image
                             src = "/Favorites.png"
