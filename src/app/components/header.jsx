@@ -3,9 +3,11 @@ import LogoDark from "./logoDark"
 import Image from "next/image";
 import SubNavButton from "./subnavButton";
 import SubNavDivider from "./subnavDivider";
+import ProductAdMain from "@/app/components/productAdMain";
 export default function Header(){
 
     return(
+        <>
         <header className="flex flex-col">
             {/* Main Header */}
             <div  className="flex justify-between md:justify-center p-4 bg-[#FFFFFF] text-black">
@@ -104,5 +106,14 @@ export default function Header(){
                 />
             </div>
         </header>
+        <main>
+            <div className={"grid-cols-1"}>
+                <ProductAdMain/>
+                Product Component Goes here
+            </div>
+
+        </main>
+        </>
+
     );
 }
