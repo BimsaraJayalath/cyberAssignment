@@ -5,7 +5,7 @@ export default function LogoDark() {
         <div>
             {/*Light mode logo*/}
             <Image
-                src = "/LogoLight.png"
+                src = "/LogoBlack.png"
                 alt = "My Shop Logo"
                 width={96}
                 height={32}
