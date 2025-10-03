@@ -2,6 +2,7 @@
 import LogoDark from "./logoDark"
 import Image from "next/image";
 import SubNavButton from "./subnavButton";
+import SubNavDivider from "./subnavDivider";
 export default function Header(){
 
     return(
@@ -65,16 +66,37 @@ export default function Header(){
                 </button>
             </div>
             {/* Sub Nav Header */}
-            <div className="flex flex-row bg-gray-700 items-center justify-center">
+            <div className="flex flex-row bg-[#2E2E2E] h-[81px] items-center justify-center">
                 <SubNavButton
-                image="/globe.svg"
-                text="Computers"
-                alt="Computers Icon"
+                    image="/Phones.svg"
+                    text="Phones"
+                    alt="Phone Icon"
                 />
+                <SubNavDivider />
                 <SubNavButton
-                    image="/globe.svg"
+                    image="/Computers.svg"
                     text="Computers"
-                    alt="Computers Icon"
+                    alt="Computer Icon"
+                />
+                <SubNavDivider />
+                <SubNavButton
+                    image={"/Smart Watches.svg"}
+                    text="Smart Watches"
+                />
+                <SubNavDivider />
+                <SubNavButton
+                    image={"/Cameras.svg"}
+                    text="Cameras"
+                />
+                <SubNavDivider />
+                <SubNavButton
+                    image={"/Headphones.svg"}
+                    text="Headphones"
+                />
+                <SubNavDivider />
+                <SubNavButton
+                    image={"/Gaming.svg"}
+                    text="Gaming"
                 />
             </div>
         </header>
