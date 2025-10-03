@@ -109,7 +109,11 @@ export default function Header(){
         <main>
             <div className={"grid grid-cols-2"}>
                 <ProductAdBanner/>
-                <ProductAdBanner/>
+                <ProductAdBanner
+                    title={"Macbook Air"}
+                    desc={"The new 15-inch Macbook Air makes room for more of what you love with a spacious Liquid Retina display"}
+                    imagePath={"/Macbook Pro 14.png"}
+                    isImageLeft={false}/>
                 Product Component Goes here
             </div>
 

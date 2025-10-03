@@ -18,6 +18,7 @@ export default function ProductAdBanner({bgColor = "#FFFFFF",
                     alt={alt}
                     height={300}
                     width={300}
+                    className={"object-cover"}
                 />
             </div>
             <div className="flex flex-col justify-center p-8 text-black">
