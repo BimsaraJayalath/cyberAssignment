@@ -1,4 +1,5 @@
 ﻿import Image from "next/image";
+import ShopNowButton from "./shopNowButton";
 
 export default function MainProductAdBanner({
                                                 bgColor = "#FFFFFF",
@@ -29,31 +30,31 @@ export default function MainProductAdBanner({
                     className={"object-cover"}
                 />
             </div>
-            <div className="flex flex-col justify-center p-8">
-                <h3 
-                    className="text-2xl" 
+            <div className="flex flex-col justify-center items-start p-8">
+                <h3
+                    className="text-2xl"
                     style={{
                         color: preHeaderFontColor,
                         fontFamily: 'var(--font-inter)'
                     }}
-                > 
-                    {preHeader} 
+                >
+                    {preHeader}
                 </h3>
                 <div className="flex flex-row gap-2">
-                    <span 
-                        className="font-normal" 
+                    <span
+                        className="font-normal"
                         style={{
-                            fontSize: '3rem', 
+                            fontSize: '3rem',
                             color: titleFontColor,
                             fontFamily: 'var(--font-figtree)'
                         }}
                     >
                         {title}
                     </span>
-                    <span 
-                        className="font-bold" 
+                    <span
+                        className="font-bold"
                         style={{
-                            fontSize: '3rem', 
+                            fontSize: '3rem',
                             color: titleFontColor,
                             fontFamily: 'var(--font-roboto)'
                         }}
@@ -61,8 +62,8 @@ export default function MainProductAdBanner({
                         {titleBoldSuffix}
                     </span>
                 </div>
-                <p 
-                    className=" mt-2" 
+                <p
+                    className="mb-4"
                     style={{
                         fontSize: '1rem',
                         color: descFontColor,
@@ -71,6 +72,7 @@ export default function MainProductAdBanner({
                 >
                     {desc}
                 </p>
+                <ShopNowButton/>
             </div>
         </div>
     )
