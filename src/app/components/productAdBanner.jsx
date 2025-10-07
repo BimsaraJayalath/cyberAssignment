@@ -33,9 +33,10 @@ export default function ProductAdBanner({
             <div className="flex flex-col justify-center items-start p-8 text-black">
                 <div className={"flex flex-row"}>
                     <h1 className="mr-2 text-2xl" style={{color: titleFontColor}}>{title}</h1>
-                    <h1 className="font-bold text-2xl" style={{color: titleFontColor}}>{titleBoldSuffix}</h1>
+                    <h1 className="font-bold text-2xl align-bottom"
+                        style={{color: titleFontColor}}>{titleBoldSuffix}</h1>
                 </div>
-                <p className="mt-2" style={{color: descFontColor, fontSize: '0.75rem'}}>{desc}</p>
+                <p className="mt-2 mb-4" style={{color: descFontColor, fontSize: '0.75rem'}}>{desc}</p>
                 {isShopNowButton && <ShopNowButton isDark={isShopNowButtonDark}/>}
             </div>
         </div>
