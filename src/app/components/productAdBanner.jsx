@@ -18,7 +18,7 @@ export default function ProductAdBanner({
 
     return (
         <div
-            className={`flex ${isImageLeft ? "flex-row" : "flex-row-reverse"} bg-gray-300 w-full h-full`}
+            className={`flex flex-col items-center ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full h-full`}
             style={{backgroundColor: bgColor}}
         >
             <div className={"flex"}>
@@ -27,7 +27,7 @@ export default function ProductAdBanner({
                     alt={alt}
                     height={300}
                     width={300}
-                    className={"object-cover"}
+                    className={"object-contain"}
                 />
             </div>
             <div className="flex flex-col justify-center items-start p-8 text-black">
@@ -36,7 +36,8 @@ export default function ProductAdBanner({
                     <h1 className="font-bold text-2xl align-bottom"
                         style={{color: titleFontColor}}>{titleBoldSuffix}</h1>
                 </div>
-                <p className="mt-2 mb-4" style={{color: descFontColor, fontSize: '0.75rem'}}>{desc}</p>
+                <p className="mt-2 mb-4 text-center md:text-start"
+                   style={{color: descFontColor, fontSize: '0.75rem'}}>{desc}</p>
                 {isShopNowButton && <ShopNowButton isDark={isShopNowButtonDark}/>}
             </div>
         </div>
