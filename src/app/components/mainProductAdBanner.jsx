@@ -10,7 +10,7 @@ export default function MainProductAdBanner({
                                                 preHeader = "Pro.Beyond.",
                                                 titleFontColor = "#FFFFFF",
                                                 descFontColor = "#7a777c",
-                                                preHeaderFontColor = "8264e4",
+                                                preHeaderFontColor = "#7a777c",
                                                 desc = "Incredibly powerful CPUs, GPUs, and an SSD with \n integrated I/O " +
                                                 "will redefine your PlayStation experience."
                                             }) {
@@ -30,12 +30,47 @@ export default function MainProductAdBanner({
                 />
             </div>
             <div className="flex flex-col justify-center p-8">
-                <h3 className="text-2xl" style={{color: preHeaderFontColor}}> {preHeader} </h3>
+                <h3 
+                    className="text-2xl" 
+                    style={{
+                        color: preHeaderFontColor,
+                        fontFamily: 'var(--font-inter)'
+                    }}
+                > 
+                    {preHeader} 
+                </h3>
                 <div className="flex flex-row gap-2">
-                    <span className="font-normal" style={{fontSize: '3rem', color: titleFontColor}}>{title}</span>
-                    <span className="font-bold" style={{fontSize: '3rem', color: titleFontColor}}>{titleBoldSuffix}</span>
+                    <span 
+                        className="font-normal" 
+                        style={{
+                            fontSize: '3rem', 
+                            color: titleFontColor,
+                            fontFamily: 'var(--font-figtree)'
+                        }}
+                    >
+                        {title}
+                    </span>
+                    <span 
+                        className="font-bold" 
+                        style={{
+                            fontSize: '3rem', 
+                            color: titleFontColor,
+                            fontFamily: 'var(--font-roboto)'
+                        }}
+                    >
+                        {titleBoldSuffix}
+                    </span>
                 </div>
-                <p className="text-lg mt-2" style={{color: descFontColor}}>{desc}</p>
+                <p 
+                    className=" mt-2" 
+                    style={{
+                        fontSize: '1rem',
+                        color: descFontColor,
+                        fontFamily: 'var(--font-inter)'
+                    }}
+                >
+                    {desc}
+                </p>
             </div>
         </div>
     )
