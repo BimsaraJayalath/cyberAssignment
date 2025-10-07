@@ -35,7 +35,7 @@ export default function ProductAdBanner({
                     <h1 className="mr-2 text-2xl" style={{color: titleFontColor}}>{title}</h1>
                     <h1 className="font-bold text-2xl" style={{color: titleFontColor}}>{titleBoldSuffix}</h1>
                 </div>
-                <p className="mt-2" style={{color: descFontColor, fontSize: '1rem'}}>{desc}</p>
+                <p className="mt-2" style={{color: descFontColor, fontSize: '0.75rem'}}>{desc}</p>
                 {isShopNowButton && <ShopNowButton isDark={isShopNowButtonDark}/>}
             </div>
         </div>
