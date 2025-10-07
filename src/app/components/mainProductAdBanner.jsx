@@ -9,8 +9,8 @@ export default function MainProductAdBanner({
                                                 titleBoldSuffix = "Pro",
                                                 preHeader = "Pro.Beyond.",
                                                 titleFontColor = "#FFFFFF",
-                                                descFontColor = "#FFFFFF",
-                                                preHeaderFontColor = "7a777c",
+                                                descFontColor = "#7a777c",
+                                                preHeaderFontColor = "8264e4",
                                                 desc = "Incredibly powerful CPUs, GPUs, and an SSD with \n integrated I/O " +
                                                 "will redefine your PlayStation experience."
                                             }) {
@@ -29,13 +29,13 @@ export default function MainProductAdBanner({
                     className={"object-cover"}
                 />
             </div>
-            <div className="flex flex-col justify-center p-8 text-black">
-                <h3 className={"text-2xl"}> {preHeader} </h3>
-                <div className={"flex flex-row gap-2"}>
-                    <span className="text-4xl">{title}</span>
-                    <span className={"text-4xl font-bold"}>{titleBoldSuffix}</span>
+            <div className="flex flex-col justify-center p-8">
+                <h3 className="text-2xl" style={{color: preHeaderFontColor}}> {preHeader} </h3>
+                <div className="flex flex-row gap-2">
+                    <span className="font-normal" style={{fontSize: '3rem', color: titleFontColor}}>{title}</span>
+                    <span className="font-bold" style={{fontSize: '3rem', color: titleFontColor}}>{titleBoldSuffix}</span>
                 </div>
-                <p className="text-lg mt-2">{desc}</p>
+                <p className="text-lg mt-2" style={{color: descFontColor}}>{desc}</p>
             </div>
         </div>
     )
