@@ -7,7 +7,7 @@ export default function ProductsPage() {
         <main>
             <Header/>
             <main>
-                <div>
+                <div className={""}>
                     <MainProductAdBanner
                         bgColor={"#211c24"}
                         title={"IPhone 14"}
