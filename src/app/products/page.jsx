@@ -21,21 +21,27 @@ export default function ProductsPage() {
                         <ProductAdBanner/>
                         <div className={'grid grid-cols-2'}>
                             <ProductAdBanner
-                                title={"Apple AirPods Max"}
+                                title={"Apple AirPods"}
+                                titleBoldSuffix={"Max"}
                                 desc={"Computational audio. Listen, it's powerful"}
                                 imagePath={"/AirPods Max.png"}
                             />
                             <ProductAdBanner
-                                title={"Apple Vision Pro"}
+                                title={"Apple Vision"}
+                                titleBoldSuffix={"Pro"}
                                 desc={"An immersive way to experience entertainment"}
                                 imagePath={"/Apple Vision Pro.png"}
                             />
                         </div>
                     </div>
                     <ProductAdBanner
-                        title={"Macbook Air"}
+                        title={"Macbook"}
+                        titleBoldSuffix={"Air"}
                         desc={"The new 15-inch Macbook Air makes room for more of what you love with a spacious Liquid Retina display"}
                         imagePath={"/Macbook Pro 14.png"}
+                        bgColor={"#ededed"}
+                        isShopNowButton={true}
+                        isShopNowButtonDark={false}
                         isImageLeft={false}/>
                     Product Component Goes here
                 </div>

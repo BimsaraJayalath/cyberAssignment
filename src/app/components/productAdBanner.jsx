@@ -1,16 +1,24 @@
 ﻿import Image from "next/image";
-export default function ProductAdBanner({bgColor = "#FFFFFF",
-    imagePath = "/PlayStation.png",
-    isImageLeft=true,
-    alt = "Image of Playstation 5",
-    title="Playstation 5",
-    desc = "Incredibly powerful CPUs, GPUs, and an SSD with \n integrated I/O " +
-    "will redefine your PlayStation experience."}){
+import ShopNowButton from "./shopNowButton";
 
-    return(
+export default function ProductAdBanner({
+                                            bgColor = "#FFFFFF",
+                                            imagePath = "/PlayStation.png",
+                                            isImageLeft = true,
+                                            isShopNowButton = false,
+                                            isShopNowButtonDark = false,
+                                            titleBoldSuffix = "",
+                                            descFontColor = "#7a777c",
+                                            alt = "Image of Playstation 5",
+                                            title = "Playstation 5",
+                                            desc = "Incredibly powerful CPUs, GPUs, and an SSD with \n integrated I/O " +
+                                            "will redefine your PlayStation experience."
+                                        }) {
+
+    return (
         <div
-            className={`flex ${isImageLeft ? "flex-row": "flex-row-reverse"} bg-gray-300 w-full h-full`}
-        style={{backgroundColor: bgColor}}
+            className={`flex ${isImageLeft ? "flex-row" : "flex-row-reverse"} bg-gray-300 w-full h-full`}
+            style={{backgroundColor: bgColor}}
         >
             <div className={"flex"}>
                 <Image
@@ -21,9 +29,13 @@ export default function ProductAdBanner({bgColor = "#FFFFFF",
                     className={"object-cover"}
                 />
             </div>
-            <div className="flex flex-col justify-center p-8 text-black">
-                <h1 className="text-4xl font-bold">{title}</h1>
-                <p className="text-lg mt-2">{desc}</p>
+            <div className="flex flex-col justify-center items-start p-8 text-black">
+                <div className={"flex flex-row"}>
+                    <h1 className="mr-2 text-2xl">{title}</h1>
+                    <h1 className="font-bold text-2xl">{titleBoldSuffix}</h1>
+                </div>
+                <p className="mt-2" style={{color: descFontColor, fontSize: '1rem'}}>{desc}</p>
+                {isShopNowButton && <ShopNowButton isDark={isShopNowButtonDark}/>}
             </div>
         </div>
     )

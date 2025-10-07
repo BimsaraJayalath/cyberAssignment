@@ -72,7 +72,8 @@ export default function MainProductAdBanner({
                 >
                     {desc}
                 </p>
-                <ShopNowButton/>
+                <ShopNowButton
+                    isDark={true}/>
             </div>
         </div>
     )
