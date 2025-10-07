@@ -16,10 +16,10 @@ export default function ProductsPage() {
                         imagePath={"/Iphone Image.png"}
                         isImageLeft={false}/>
                 </div>
-                <div className={"grid grid-cols-2 h-[300px]"}>
+                <div className={"grid grid-cols-1 md:grid-cols-2 h-[300px]"}>
                     <div className={'grid grid-cols-1'}>
                         <ProductAdBanner/>
-                        <div className={'grid grid-cols-2'}>
+                        <div className={'grid grid-cols-1 md:grid-cols-2'}>
                             <ProductAdBanner
                                 title={"Apple AirPods"}
                                 titleBoldSuffix={"Max"}
