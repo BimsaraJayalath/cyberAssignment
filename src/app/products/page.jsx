@@ -1,9 +1,46 @@
 ﻿import Header from "../components/header";
+import ProductAdBanner from "@/app/components/productAdBanner";
+import MainProductAdBanner from "@/app/components/mainProductAdBanner";
 
 export default function ProductsPage() {
     return (
         <main>
             <Header/>
+            <main>
+                <div>
+                    <MainProductAdBanner
+                        bgColor={"#211c24"}
+                        title={"IPhone 14"}
+                        titleBoldSuffix={"Pro"}
+                        desc={"Created to change everything for the better. For everyone"}
+                        imagePath={"/Iphone Image.png"}
+                        isImageLeft={false}/>
+                </div>
+                <div className={"grid grid-cols-2 h-[300px]"}>
+                    <div className={'grid grid-cols-1'}>
+                        <ProductAdBanner/>
+                        <div className={'grid grid-cols-2'}>
+                            <ProductAdBanner
+                                title={"Apple AirPods Max"}
+                                desc={"Computational audio. Listen, it's powerful"}
+                                imagePath={"/AirPods Max.png"}
+                            />
+                            <ProductAdBanner
+                                title={"Apple Vision Pro"}
+                                desc={"An immersive way to experience entertainment"}
+                                imagePath={"/Apple Vision Pro.png"}
+                            />
+                        </div>
+                    </div>
+                    <ProductAdBanner
+                        title={"Macbook Air"}
+                        desc={"The new 15-inch Macbook Air makes room for more of what you love with a spacious Liquid Retina display"}
+                        imagePath={"/Macbook Pro 14.png"}
+                        isImageLeft={false}/>
+                    Product Component Goes here
+                </div>
+
+            </main>
         </main>
     );
 }
