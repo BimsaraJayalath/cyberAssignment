@@ -29,6 +29,8 @@ export default function ProductsPage() {
                             <ProductAdBanner
                                 title={"Apple Vision"}
                                 titleBoldSuffix={"Pro"}
+                                titleFontColor={"#FFFFFF"}
+                                bgColor={"#353535"}
                                 desc={"An immersive way to experience entertainment"}
                                 imagePath={"/Apple Vision Pro.png"}
                             />

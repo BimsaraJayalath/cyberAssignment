@@ -8,6 +8,7 @@ export default function ProductAdBanner({
                                             isShopNowButton = false,
                                             isShopNowButtonDark = false,
                                             titleBoldSuffix = "",
+                                            titleFontColor = "#000000",
                                             descFontColor = "#7a777c",
                                             alt = "Image of Playstation 5",
                                             title = "Playstation 5",
@@ -31,8 +32,8 @@ export default function ProductAdBanner({
             </div>
             <div className="flex flex-col justify-center items-start p-8 text-black">
                 <div className={"flex flex-row"}>
-                    <h1 className="mr-2 text-2xl">{title}</h1>
-                    <h1 className="font-bold text-2xl">{titleBoldSuffix}</h1>
+                    <h1 className="mr-2 text-2xl" style={{color: titleFontColor}}>{title}</h1>
+                    <h1 className="font-bold text-2xl" style={{color: titleFontColor}}>{titleBoldSuffix}</h1>
                 </div>
                 <p className="mt-2" style={{color: descFontColor, fontSize: '1rem'}}>{desc}</p>
                 {isShopNowButton && <ShopNowButton isDark={isShopNowButtonDark}/>}
