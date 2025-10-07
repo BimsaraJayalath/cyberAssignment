@@ -18,10 +18,10 @@ export default function MainProductAdBanner({
 
     return (
         <div
-            className={`flex ${isImageLeft ? "flex-row" : "flex-row-reverse"} bg-gray-300 w-full h-full justify-center`}
+            className={`flex flex-col-reverse ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full h-full justify-center`}
             style={{backgroundColor: bgColor}}
         >
-            <div className={"flex"}>
+            <div className={"flex justify-center"}>
                 <Image
                     src={imagePath}
                     alt={alt}
@@ -30,7 +30,7 @@ export default function MainProductAdBanner({
                     className={"object-cover"}
                 />
             </div>
-            <div className="flex flex-col justify-center items-start p-8">
+            <div className="flex flex-col justify-center align-top md:items-start md:align-middle p-8">
                 <h3
                     className="text-2xl"
                     style={{
