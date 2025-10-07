@@ -30,7 +30,7 @@ export default function MainProductAdBanner({
                     className={"object-cover"}
                 />
             </div>
-            <div className="flex flex-col justify-center align-top md:items-start md:align-middle p-8">
+            <div className="flex flex-col justify-center items-center text-center md:items-start p-8">
                 <h3
                     className="text-2xl"
                     style={{
