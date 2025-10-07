@@ -18,18 +18,21 @@ export default function ProductsPage() {
                 </div>
                 <div className={"grid grid-cols-1 md:grid-cols-2 md:h-[300px]"}>
                     <div className={'grid grid-cols-1'}>
-                        <ProductAdBanner/>
+                        <ProductAdBanner
+                            mobileImagePath={"/Playstation Mobile.png"}/>
                         <div className={'grid grid-cols-1 md:grid-cols-2'}>
                             <ProductAdBanner
                                 title={"Apple AirPods"}
                                 titleBoldSuffix={"Max"}
                                 desc={"Computational audio. Listen, it's powerful"}
+                                mobileImagePath={"/AirPods Max Mobile.png"}
                                 imagePath={"/AirPods Max.png"}
                             />
                             <ProductAdBanner
                                 title={"Apple Vision"}
                                 titleBoldSuffix={"Pro"}
                                 titleFontColor={"#FFFFFF"}
+                                mobileImagePath={"/Apple Vision Pro Mobile.png"}
                                 bgColor={"#353535"}
                                 desc={"An immersive way to experience entertainment"}
                                 imagePath={"/Apple Vision Pro.png"}
@@ -42,6 +45,7 @@ export default function ProductsPage() {
                         desc={"The new 15-inch Macbook Air makes room for more of what you love with a spacious Liquid Retina display"}
                         imagePath={"/Macbook Pro 14.png"}
                         bgColor={"#ededed"}
+                        mobileImagePath={"/Macbook Pro 14 Mobile.png"}
                         isShopNowButton={true}
                         isShopNowButtonDark={false}
                         isImageLeft={false}/>

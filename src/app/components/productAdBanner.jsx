@@ -4,6 +4,7 @@ import ShopNowButton from "./shopNowButton";
 export default function ProductAdBanner({
                                             bgColor = "#FFFFFF",
                                             imagePath = "/PlayStation.png",
+                                            mobileImagePath = null,
                                             isImageLeft = true,
                                             isShopNowButton = false,
                                             isShopNowButtonDark = false,
@@ -18,16 +19,28 @@ export default function ProductAdBanner({
 
     return (
         <div
-            className={`flex flex-col items-center ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full h-full`}
+            className={`flex flex-col items-center ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full md:h-full`}
             style={{backgroundColor: bgColor}}
         >
             <div className={"flex"}>
+                {/* Mobile Image - Hidden on medium screens and up */}
+                {mobileImagePath && (
+                    <Image
+                        src={mobileImagePath}
+                        alt={alt}
+                        height={300}
+                        width={300}
+                        className={"object-contain md:hidden"}
+                    />
+                )}
+                
+                {/* Desktop Image - Hidden on mobile, shown on medium screens and up */}
                 <Image
                     src={imagePath}
                     alt={alt}
                     height={300}
                     width={300}
-                    className={"object-contain"}
+                    className={`object-contain ${mobileImagePath ? 'hidden md:block' : ''}`}
                 />
             </div>
             <div className="flex flex-col justify-center items-start p-8 text-black">
