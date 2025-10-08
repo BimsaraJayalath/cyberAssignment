@@ -19,7 +19,7 @@ export default function ProductsPage() {
                         isImageLeft={false}/>
                 </div>
                 <div id="SecondaryHeroAd" className={"grid grid-cols-1 md:grid-cols-2 max-h-300"}>
-                    <div id="SecondaryHeroAdLeft" className={'grid grid-cols-1'}>
+                    <div id="SecondaryHeroAdLeft" className={'flex flex-col'}>
                         <ProductAdBanner
                             mobileImagePath={"/Playstation Mobile.png"}/>
                         <div className={'grid grid-cols-1 md:grid-cols-2'}>
