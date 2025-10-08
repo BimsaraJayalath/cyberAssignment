@@ -5,6 +5,7 @@ import BrowseByCategoryButton from "@/app/components/browseByCategoryButton";
 import Image from "next/image";
 import FeaturedProductsHeaderButton from "@/app/components/FeaturedProductsHeaderButton";
 import FeaturedProduct from "@/app/components/featuredProduct";
+import MiddleProductAdBanner from "@/app/components/middleProductAdBanner";
 
 export default function ProductsPage() {
     return (
@@ -140,6 +141,9 @@ export default function ProductsPage() {
                             price={398}/>
                     </div>
 
+                </div>
+                <div id={"MiddleCarouselBanner"} className={"mt-16"}>
+                    <MiddleProductAdBanner/>
                 </div>
             </main>
 
