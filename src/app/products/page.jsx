@@ -110,8 +110,14 @@ export default function ProductsPage() {
                     </div>
                     <div className={"grid grid-cols-2 px-4 py-4 gap-4"}>
                         <FeaturedProduct/>
-                        <FeaturedProduct/>
-                        <FeaturedProduct/>
+                        <FeaturedProduct
+                            desc={"Blackmagic Pocket Cinema Camera 6k 4K 200FPS"}
+                            price={2535}
+                            imgPath={"/FP Blackmagic Pocket.png"}/>
+                        <FeaturedProduct
+                            price={399}
+                            imgPath={"/FP Apple Watch Series 9.png"}
+                            desc={"Apple Watch Series 9 GPS 41mm Starlight Start Bright I wish I was"}/>
                         <FeaturedProduct/>
                         <FeaturedProduct/>
                         <FeaturedProduct/>
