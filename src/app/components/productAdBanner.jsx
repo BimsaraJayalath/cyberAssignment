@@ -19,7 +19,7 @@ export default function ProductAdBanner({
 
     return (
         <div
-            className={`flex flex-col items-center ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full h-max-300`}
+            className={`flex flex-col items-center ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} bg-gray-300 w-full md:h-max-300`}
             style={{backgroundColor: bgColor}}
         >
             <div className={"flex"}>

@@ -3,12 +3,13 @@ import ProductAdBanner from "@/app/components/productAdBanner";
 import MainProductAdBanner from "@/app/components/mainProductAdBanner"
 import BrowseByCategoryButton from "@/app/components/browseByCategoryButton";
 import Image from "next/image";
+import FeaturedProductsHeaderButton from "@/app/components/FeaturedProductsHeaderButton";
 
 export default function ProductsPage() {
     return (
         <div>
             <Header/>
-            <main>
+            <main className={"bg-white"}>
                 <div id="MainHeroAd" className={""}>
                     <MainProductAdBanner
                         bgColor={"#211c24"}
@@ -18,7 +19,7 @@ export default function ProductsPage() {
                         imagePath={"/Iphone Image.png"}
                         isImageLeft={false}/>
                 </div>
-                <div id="SecondaryHeroAd" className={"grid grid-cols-1 md:grid-cols-2 max-h-300"}>
+                <div id="SecondaryHeroAd" className={"grid grid-cols-1 md:grid-cols-2 md:max-h-300"}>
                     <div id="SecondaryHeroAdLeft" className={'flex flex-col'}>
                         <ProductAdBanner
                             mobileImagePath={"/Playstation Mobile.png"}/>
@@ -95,6 +96,18 @@ export default function ProductsPage() {
                             iconPath={"/Gaming.svg"}
                             name="Gaming"/>
                     </div>
+                </div>
+                <div id="FeaturedProductsSection" className={"mt-4 bg-white mb-4"}>
+                    <div className={"bg-white flex flex-row justify-around gap-x-2 px-3"}>
+                        <FeaturedProductsHeaderButton
+                            name={"New Arrival"}/>
+                        <FeaturedProductsHeaderButton
+                            name={"Bestseller"}/>
+                        <FeaturedProductsHeaderButton
+                            name={"Featured Products"}/>
+
+                    </div>
+
                 </div>
             </main>
 
