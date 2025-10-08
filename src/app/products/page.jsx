@@ -98,8 +98,8 @@ export default function ProductsPage() {
                             name="Gaming"/>
                     </div>
                 </div>
-                <div id="FeaturedProductsSection" className={"mt-4 bg-white mb-4"}>
-                    <div className={"bg-white flex flex-row justify-around gap-x-2 px-3"}>
+                <div id="FeaturedProductsSection" className={"mt-16 bg-white mb-4"}>
+                    <div className={"bg-white flex flex-row justify-around gap-x-2 px-3 mb-8"}>
                         <FeaturedProductsHeaderButton
                             name={"New Arrival"}/>
                         <FeaturedProductsHeaderButton
@@ -108,7 +108,14 @@ export default function ProductsPage() {
                             name={"Featured Products"}/>
 
                     </div>
-                    <div className={"grid grid-cols-2"}>
+                    <div className={"grid grid-cols-2 px-4 py-4 gap-4"}>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
+                        <FeaturedProduct/>
                         <FeaturedProduct/>
                     </div>
 

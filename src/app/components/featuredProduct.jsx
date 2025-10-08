@@ -7,8 +7,8 @@ export default function FeaturedProduct({
                                             price = 900
                                         }) {
     return (
-        <div className={"flex flex-col bg-[#dedede] rounded-xl h-[352]"}>
-            <div className={"place-items-end"}>
+        <div className={"flex flex-col bg-[#dedede] rounded-xl"}>
+            <div className={"flex justify-end p-2 mr-4"}>
                 <button className={"cursor-pointer hover:scale-110"}><Image
                     src={"/Favorites.png"}
                     alt={"Like Item"}
@@ -20,11 +20,12 @@ export default function FeaturedProduct({
                 <Image
                     src={imgPath}
                     alt={imgAlt}
-                    width={104}
-                    height={104}/>
-                <span className={"text-black text-2xl text-center line-clamp-2 w-[75%]"}>{desc}</span>
-                <span className={"text-black text-3xl py-3 font-bold"}>${price}</span>
-                <button className={"cursor-pointer bg-black rounded-xl text-white py-4 px-8 hover:bg-gray-500"}>Buy Now
+                    width={96}
+                    height={96}/>
+                <span className={"text-black text-xl text-center line-clamp-2 w-[80%] mt-2"}>{desc}</span>
+                <span className={"text-black text-2xl py-3 font-bold"}>${price}</span>
+                <button className={"cursor-pointer bg-black rounded-xl text-white py-4 px-8 hover:bg-gray-500 mb-7"}>Buy
+                    Now
                 </button>
             </div>
         </div>
