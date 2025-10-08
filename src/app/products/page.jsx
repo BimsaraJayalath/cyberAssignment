@@ -9,7 +9,7 @@ export default function ProductsPage() {
         <div>
             <Header/>
             <main>
-                <div className={""}>
+                <div id="MainHeroAd" className={""}>
                     <MainProductAdBanner
                         bgColor={"#211c24"}
                         title={"IPhone 14"}
@@ -18,8 +18,8 @@ export default function ProductsPage() {
                         imagePath={"/Iphone Image.png"}
                         isImageLeft={false}/>
                 </div>
-                <div className={"grid grid-cols-1 md:grid-cols-2 md:h-[300px]"}>
-                    <div className={'grid grid-cols-1'}>
+                <div id="SecondaryHeroAd" className={"grid grid-cols-1 md:grid-cols-2 max-h-300"}>
+                    <div id="SecondaryHeroAdLeft" className={'grid grid-cols-1'}>
                         <ProductAdBanner
                             mobileImagePath={"/Playstation Mobile.png"}/>
                         <div className={'grid grid-cols-1 md:grid-cols-2'}>
@@ -52,51 +52,51 @@ export default function ProductsPage() {
                         isShopNowButtonDark={false}
                         isImageLeft={false}/>
                 </div>
-            </main>
-            <div className={"bg-white flex flex-col"}>
-                <div className="flex flex-row justify-around h-[100px] bg-white items-center">
-                    <span className="text-black text-2xl font-bold"> Browse By Category </span>
-                    <div className="flex gap-4">
-                        <button className="px-4 py-2 text-black cursor-pointer hover:scale-120">
-                            <Image
-                                src={"/Arrow.svg"}
-                                alt={"Left Arrow"}
-                                width={32}
-                                height={32}
-                            />
-                        </button>
-                        <button
-                            className="px-4 py-2 text-black -scale-x-100 cursor-pointer hover:scale-x-[-1.2] hover:scale-y-120">
-                            <Image
-                                src={"/Arrow.svg"}
-                                alt={"Right Arrow"}
-                                width={32}
-                                height={32}
-                            />
-                        </button>
+                <div id="BBCSection" className={"bg-white flex flex-col"}>
+                    <div className="flex flex-row justify-around h-[100px] bg-white items-center">
+                        <span className="text-black text-2xl font-bold"> Browse By Category </span>
+                        <div className="flex gap-4">
+                            <button className="px-4 py-2 text-black cursor-pointer hover:scale-120">
+                                <Image
+                                    src={"/Arrow.svg"}
+                                    alt={"Left Arrow"}
+                                    width={32}
+                                    height={32}
+                                />
+                            </button>
+                            <button
+                                className="px-4 py-2 text-black -scale-x-100 cursor-pointer hover:scale-x-[-1.2] hover:scale-y-120">
+                                <Image
+                                    src={"/Arrow.svg"}
+                                    alt={"Right Arrow"}
+                                    width={32}
+                                    height={32}
+                                />
+                            </button>
+                        </div>
+                    </div>
+                    <div className={"grid grid-cols-2 gap-y-3 justify-items-center px-8"}>
+                        <BrowseByCategoryButton
+                            iconPath={"/Phones.svg"}
+                            name="Phones"/>
+                        <BrowseByCategoryButton
+                            iconPath={"/Smart Watches.svg"}
+                            name="Smart Watches"/>
+                        <BrowseByCategoryButton
+                            iconPath={"/Cameras.svg"}
+                            name="Cameras"/>
+                        <BrowseByCategoryButton
+                            iconPath={"/Headphones.svg"}
+                            name="Headphones"/>
+                        <BrowseByCategoryButton
+                            iconPath={"/Computers.svg"}
+                            name="Computers"/>
+                        <BrowseByCategoryButton
+                            iconPath={"/Gaming.svg"}
+                            name="Gaming"/>
                     </div>
                 </div>
-                <div className={"grid grid-cols-2 gap-y-3 justify-items-center px-8"}>
-                    <BrowseByCategoryButton
-                        iconPath={"/Phones.svg"}
-                        name="Phones"/>
-                    <BrowseByCategoryButton
-                        iconPath={"/Smart Watches.svg"}
-                        name="Smart Watches"/>
-                    <BrowseByCategoryButton
-                        iconPath={"/Cameras.svg"}
-                        name="Cameras"/>
-                    <BrowseByCategoryButton
-                        iconPath={"/Headphones.svg"}
-                        name="Headphones"/>
-                    <BrowseByCategoryButton
-                        iconPath={"/Computers.svg"}
-                        name="Computers"/>
-                    <BrowseByCategoryButton
-                        iconPath={"/Gaming.svg"}
-                        name="Gaming"/>
-                </div>
-            </div>
+            </main>
 
 
         </div>

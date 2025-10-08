@@ -30,7 +30,7 @@ export default function ProductAdBanner({
                         alt={alt}
                         height={300}
                         width={300}
-                        className={"object-contain md:hidden"}
+                        className={"object-cover md:hidden"}
                     />
                 )}
 
