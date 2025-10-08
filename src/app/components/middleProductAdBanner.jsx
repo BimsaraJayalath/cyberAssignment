@@ -10,8 +10,8 @@ export default function MiddleProductAdBanner(imgPath = "/iPad Pro.png", title =
                 width={360}
                 height={360}
             />
-            <span>{title}</span>
-            <span>{desc}</span>
+            <span className={"my-2"} style={{fontSize: '3.5rem'}}>{title}</span>
+            <span className={"text-[#909090] text-xl w-[80%] mb-8"}>{desc}</span>
             <ShopNowButton
                 isDark={false}/>
             <div id={"Carousel Buttons"}>
