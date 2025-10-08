@@ -118,11 +118,26 @@ export default function ProductsPage() {
                             price={399}
                             imgPath={"/FP Apple Watch Series 9.png"}
                             desc={"Apple Watch Series 9 GPS 41mm Starlight Start Bright I wish I was"}/>
-                        <FeaturedProduct/>
-                        <FeaturedProduct/>
-                        <FeaturedProduct/>
-                        <FeaturedProduct/>
-                        <FeaturedProduct/>
+                        <FeaturedProduct
+                            price={549}
+                            imgPath={"/FP AirPods max Silver.png"}
+                            desc={"AirPods Max Silver"}/>
+                        <FeaturedProduct
+                            price={369}
+                            desc={"Samsung Galaxy Watch 6 Classic 4.0"}
+                            imgPath={"/FP Samsung Galaxy Watch 6 Classic.png"}/>
+                        <FeaturedProduct
+                            price={1799}
+                            imgPath={"/FP Galaxy Z Fold 5.png"}
+                            desc={"Galazy Z Fold 5 Unlocked | 256GB Next Saturn"}/>
+                        <FeaturedProduct
+                            desc={"Galaxy Buds FE Graphite"}
+                            imgPath={"/FP Galaxy Buds FE.png"}
+                            price={99.99}/>
+                        <FeaturedProduct
+                            imgPath={"/FP Apple iPad 9.png"}
+                            desc={"Apple iPad 9 10.2' 64GB Wi-Fi Silver"}
+                            price={398}/>
                     </div>
 
                 </div>
