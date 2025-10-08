@@ -4,6 +4,7 @@ import MainProductAdBanner from "@/app/components/mainProductAdBanner"
 import BrowseByCategoryButton from "@/app/components/browseByCategoryButton";
 import Image from "next/image";
 import FeaturedProductsHeaderButton from "@/app/components/FeaturedProductsHeaderButton";
+import FeaturedProduct from "@/app/components/featuredProduct";
 
 export default function ProductsPage() {
     return (
@@ -106,6 +107,9 @@ export default function ProductsPage() {
                         <FeaturedProductsHeaderButton
                             name={"Featured Products"}/>
 
+                    </div>
+                    <div className={"grid grid-cols-2"}>
+                        <FeaturedProduct/>
                     </div>
 
                 </div>
