@@ -1,10 +1,12 @@
 ﻿import Header from "../components/header";
 import ProductAdBanner from "@/app/components/productAdBanner";
-import MainProductAdBanner from "@/app/components/mainProductAdBanner";
+import MainProductAdBanner from "@/app/components/mainProductAdBanner"
+import BrowseByCategoryButton from "@/app/components/browseByCategoryButton";
+import Image from "next/image";
 
 export default function ProductsPage() {
     return (
-        <main>
+        <div>
             <Header/>
             <main>
                 <div className={""}>
@@ -49,10 +51,53 @@ export default function ProductsPage() {
                         isShopNowButton={true}
                         isShopNowButtonDark={false}
                         isImageLeft={false}/>
-                    Product Component Goes here
                 </div>
-
             </main>
-        </main>
+            <div className={"bg-white flex flex-col"}>
+                <div className="flex flex-row justify-around h-[100px] bg-white items-center">
+                    <span className="text-black text-2xl font-bold"> Browse By Category </span>
+                    <div className="flex gap-4">
+                        <button className="px-4 py-2 text-black cursor-pointer hover:scale-120">
+                            <Image
+                                src={"/Arrow.svg"}
+                                alt={"Left Arrow"}
+                                width={32}
+                                height={32}
+                            />
+                        </button>
+                        <button className="px-4 py-2 text-black -scale-x-100 cursor-pointer hover:scale-x-[-1.2] hover:scale-y-120">
+                            <Image
+                                src={"/Arrow.svg"}
+                                alt={"Right Arrow"}
+                                width={32}
+                                height={32}
+                            />
+                        </button>
+                    </div>
+                </div>
+                <div className={"grid grid-cols-2 gap-y-3 justify-items-center px-8"}>
+                    <BrowseByCategoryButton
+                        iconPath={"/Phones.svg"}
+                        name="Phones"/>
+                    <BrowseByCategoryButton
+                        iconPath={"/Smart Watches.svg"}
+                        name="Smart Watches"/>
+                    <BrowseByCategoryButton
+                        iconPath={"/Phones.svg"}
+                        name="Phones"/>
+                    <BrowseByCategoryButton
+                        iconPath={"/Phones.svg"}
+                        name="Phones"/>
+                    <BrowseByCategoryButton
+                        iconPath={"/Phones.svg"}
+                        name="Phones"/>
+                    <BrowseByCategoryButton
+                        iconPath={"/Phones.svg"}
+                        name="Phones"/>
+                </div>
+            </div>
+
+
+        </div>
     );
 }
