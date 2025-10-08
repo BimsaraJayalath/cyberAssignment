@@ -65,7 +65,8 @@ export default function ProductsPage() {
                                 height={32}
                             />
                         </button>
-                        <button className="px-4 py-2 text-black -scale-x-100 cursor-pointer hover:scale-x-[-1.2] hover:scale-y-120">
+                        <button
+                            className="px-4 py-2 text-black -scale-x-100 cursor-pointer hover:scale-x-[-1.2] hover:scale-y-120">
                             <Image
                                 src={"/Arrow.svg"}
                                 alt={"Right Arrow"}
@@ -83,17 +84,17 @@ export default function ProductsPage() {
                         iconPath={"/Smart Watches.svg"}
                         name="Smart Watches"/>
                     <BrowseByCategoryButton
-                        iconPath={"/Phones.svg"}
-                        name="Phones"/>
+                        iconPath={"/Cameras.svg"}
+                        name="Cameras"/>
                     <BrowseByCategoryButton
-                        iconPath={"/Phones.svg"}
-                        name="Phones"/>
+                        iconPath={"/Headphones.svg"}
+                        name="Headphones"/>
                     <BrowseByCategoryButton
-                        iconPath={"/Phones.svg"}
-                        name="Phones"/>
+                        iconPath={"/Computers.svg"}
+                        name="Computers"/>
                     <BrowseByCategoryButton
-                        iconPath={"/Phones.svg"}
-                        name="Phones"/>
+                        iconPath={"/Gaming.svg"}
+                        name="Gaming"/>
                 </div>
             </div>
 
